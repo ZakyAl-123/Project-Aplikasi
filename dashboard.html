@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Desainer - DesainCuan</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* Sedikit CSS tambahan agar background layarnya tidak terlalu putih terang */
+        body { background-color: #f8fafc; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm px-4 py-3">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold text-primary" href="#">🎨 DesainCuan</a>
+            <div class="d-flex align-items-center gap-3">
+                <span id="user-role-badge" class="badge rounded-pill bg-primary px-3 py-2 fw-normal">Desainer</span>
+                <button onclick="logout()" class="btn btn-outline-danger btn-sm">Keluar</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        
+        <header class="mb-4">
+            <h1 id="welcome-message" class="fw-bold text-dark">Halo, Nama! 👋</h1>
+            <p class="text-secondary">Selamat datang di ruang kerjamu. Apa yang ingin kamu buat hari ini?</p>
+        </header>
+
+        <div class="row g-4 mb-5">
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="card-body">
+                        <h6 class="text-secondary">Total Saldo</h6>
+                        <h3 class="fw-bold text-dark mb-0">Rp 0</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="card-body">
+                        <h6 class="text-secondary">Proyek Aktif</h6>
+                        <h3 class="fw-bold text-dark mb-0">0</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="card-body">
+                        <h6 class="text-secondary">Aset Terjual</h6>
+                        <h3 class="fw-bold text-dark mb-0">0</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="alert alert-info d-flex align-items-center justify-content-between border-0 shadow-sm mb-4" role="alert">
+            <div class="d-flex align-items-center gap-3">
+                <span class="fs-2">🔥</span>
+                <div>
+                    <h6 class="mb-1 fw-bold text-primary">Tren Minggu Ini: Ilustrasi 3D & UI Kit</h6>
+                    <p class="mb-0 text-dark" style="font-size: 14px;">Aset bertema 3D untuk presentasi sedang banyak dicari. Yuk, buat karyamu!</p>
+                </div>
+            </div>
+            <button class="btn btn-link text-decoration-none fw-bold">Lihat Detail</button>
+        </div>
+
+        <div class="row g-4">
+            
+            <div class="col-md-8">
+                
+                <div class="row g-3 mb-4" id="designer-content">
+                    <div class="col-sm-6">
+                        <div class="card border-0 shadow-sm h-100 text-center p-3">
+                            <div class="card-body d-flex flex-column">
+                                <div class="fs-1 mb-2">📤</div>
+                                <h5 class="card-title fw-bold">Upload Aset Baru</h5>
+                                <p class="card-text text-secondary small mb-4">Jual template atau ilustrasi buatanmu ke marketplace.</p>
+                                <button class="btn btn-primary mt-auto w-100 fw-bold">Mulai Upload</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="card border-0 shadow-sm h-100 text-center p-3">
+                            <div class="card-body d-flex flex-column">
+                                <div class="fs-1 mb-2">🔍</div>
+                                <h5 class="card-title fw-bold">Cari Proyek</h5>
+                                <p class="card-text text-secondary small mb-4">Lihat daftar klien yang sedang mencari jasa desain.</p>
+                                <button class="btn btn-success mt-auto w-100 fw-bold">Lihat Job Board</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h5 class="fw-bold mb-0">Aktivitas Terakhir</h5>
+                            <a href="#" class="text-decoration-none small">Lihat Semua</a>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle">
+                                <thead class="table-light text-secondary">
+                                    <tr>
+                                        <th>Nama Proyek / Aset</th>
+                                        <th>Tanggal</th>
+                                        <th>Status</th>
+                                        <th>Nominal</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Desain Logo Cafe "Senja"</td>
+                                        <td>08 Jun 2026</td>
+                                        <td><span class="badge bg-warning text-dark">Dalam Review</span></td>
+                                        <td>Rp 500.000</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Penjualan: UI Kit E-Commerce</td>
+                                        <td>05 Jun 2026</td>
+                                        <td><span class="badge bg-success">Selesai</span></td>
+                                        <td>Rp 150.000</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div> <div class="col-md-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Kelengkapan Profil</h5>
+                        <p class="text-secondary small mb-3">Profil lengkap lebih dipercaya klien.</p>
+                        
+                        <div class="progress mb-2" style="height: 10px;">
+                            <div class="progress-bar bg-success" role="progressbar" style="width: 60%;" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                        <p class="text-end text-success fw-bold small mb-4">60% Selesai</p>
+
+                        <ul class="list-group list-group-flush small">
+                            <li class="list-group-item text-secondary text-decoration-line-through border-0 px-0">✔️ Verifikasi Email</li>
+                            <li class="list-group-item text-secondary text-decoration-line-through border-0 px-0">✔️ Isi Data Diri</li>
+                            <li class="list-group-item fw-medium border-0 px-0">❌ Tautkan Link Portofolio</li>
+                            <li class="list-group-item fw-medium border-0 px-0">❌ Upload Avatar Profile</li>
+                        </ul>
+                    </div>
+                </div>
+            </div> </div>
+    </main>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const username = localStorage.getItem("loggedInUser");
+            const role = localStorage.getItem("loggedInRole");
+
+            if (!username || !role) {
+                window.location.href = "login.html"; 
+                return;
+            }
+
+            document.getElementById('welcome-message').innerText = `Halo, ${username}! 👋`;
+            document.getElementById('user-role-badge').innerText = role;
+        });
+
+        function logout() {
+            localStorage.removeItem("loggedInUser");
+            localStorage.removeItem("loggedInRole");
+            window.location.href = "login.html"; 
+        }
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
